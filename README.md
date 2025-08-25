@@ -1,0 +1,2 @@
+# Reactor-power-distribution-reconstruction
+作者2024年西安交通大学核电应用与工程实践课作业1，主要内容为二维功率分布重构，基于matlab平台开发。
